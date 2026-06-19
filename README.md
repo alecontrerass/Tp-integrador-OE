@@ -18,3 +18,5 @@ Alejo Contreras
 
 -Elegí la opción 4 para cerrar la sesión y recibir tu número de ticket. 
 
+## Diagrama BPMN
+El diseño del proceso se encuentra en docs/diagrama.png.
