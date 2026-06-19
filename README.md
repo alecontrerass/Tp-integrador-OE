@@ -6,7 +6,7 @@ Alejo Contreras
 
 ## Cómo usamos el chatbot?
 
--Ejecutamos el archivo soporte_bot.py en Python. 
+-Ejecutamos el archivo TpintegradorOE.py en Python. 
 
 -Ingresas tu número de legajo cuando el bot te lo pida (ejemplo: legn001). 
 
